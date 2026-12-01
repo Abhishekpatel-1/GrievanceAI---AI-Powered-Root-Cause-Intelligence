@@ -1,282 +1,157 @@
 # GrievanceAI – AI-Powered Root Cause Intelligence & Repeat-Complaint Prevention
 
-> **PromptWars × DevLinkHub 8-Hour AI Building Challenge**
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-GrievanceAI-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/AI%2FML-Scikit--Learn-orange?style=for-the-badge&logo=scikitlearn" />
+</p>
 
-GrievanceAI is an intelligent government grievance management platform that goes beyond complaint tracking. It uses AI/ML to analyze citizen complaints, discover recurring patterns, identify root causes, and recommend preventive actions to government departments.
-
-![Status](https://img.shields.io/badge/Status-Demo-blue)
-![Python](https://img.shields.io/badge/Python-3.10+-green)
-![React](https://img.shields.io/badge/React-18-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.104-teal)
+<p align="center">
+  <b>Turning citizen complaints into intelligent insights and preventive government action.</b>
+</p>
 
 ---
 
-## 🎯 Key Features
+## About the Project
 
-### 1. Intelligent Dashboard
-- Real-time KPIs: total complaints, repeated complaints, root causes, high-priority areas
-- Department-wise complaint distribution charts
-- Complaint trends over time
-- Status and priority distribution analytics
+**GrievanceAI** is an AI-powered government grievance intelligence platform designed to transform traditional complaint management into a proactive, data-driven system.
 
-### 2. AI Complaint Analysis
-- Natural language complaint classification (Hindi & English)
-- Automatic category detection and department assignment
-- Priority scoring based on content analysis
-- AI-generated summaries
+Instead of simply recording and resolving complaints, GrievanceAI analyzes citizen grievances, detects duplicate and recurring issues, discovers potential root causes, identifies geographical hotspots, and recommends preventive actions to government departments.
 
-### 3. Duplicate & Repeat Detection
-- Semantic similarity using TF-IDF and cosine similarity
-- Exact, near-duplicate, and recurring complaint identification
-- Similarity scores with explanations
+The goal is to help government authorities move from **Reactive Complaint Resolution to Proactive Problem Prevention.**
 
-### 4. Root Cause Intelligence Engine ⭐
-- NLP-powered complaint clustering (K-Means)
-- Automated root cause hypothesis generation
-- Confidence scoring and evidence linking
-- Clear distinction between AI hypotheses and verified causes
+Built for the **PromptWars × DevLinkHub – 8-Hour AI Building Challenge.**
+
+## Key Features
+
+### 1. Intelligent Analytics Dashboard
+- Total complaints and resolution statistics.
+- Repeated complaint identification.
+- Department-wise complaint distribution.
+- Priority and status analytics.
+- Complaint trends and performance metrics.
+
+### 2. AI-Powered Complaint Analysis
+- Natural language complaint processing.
+- Hindi and English complaint analysis.
+- Automatic category classification.
+- Department assignment suggestions.
+- Priority detection and complaint summarization.
+
+### 3. Duplicate Complaint Detection
+- TF-IDF-based text vectorization.
+- Cosine similarity calculation.
+- Exact and near-duplicate detection.
+- Recurring complaint identification.
+- Similarity scores with explanations.
+
+### 4. Root Cause Intelligence
+- K-Means clustering for recurring complaint patterns.
+- Identification of common complaint themes.
+- Root cause hypothesis generation.
+- Confidence scoring.
+- Supporting complaint evidence.
 
 ### 5. Geographical Intelligence
-- Interactive Leaflet map with complaint hotspots
-- District-wise complaint density visualization
-- Severity-based color coding
-- Department-wise geographic filtering
+- Interactive maps using Leaflet.
+- Complaint hotspot identification.
+- District-wise complaint distribution.
+- Severity-based visualization.
+- Department-wise geographical filtering.
 
 ### 6. AI Preventive Recommendations
-- Actionable recommendations per root cause
-- Evidence-based reasoning
-- Officer accept/reject workflow
-- Human review required for all suggestions
+- AI-generated preventive suggestions.
+- Evidence-based recommendations.
+- Officer approval and rejection workflow.
+- Preventive action assignment.
+- Action progress monitoring.
 
-### 7. Department Officer Dashboard
-- Department-specific views
-- Recommendation review and action assignment
-- Preventive action tracking
+### 7. Department Management
+- Department-specific dashboards.
+- Complaint monitoring.
+- Recommendation review.
+- Officer-level action tracking.
 
 ### 8. Intervention Tracking
-- Before/after complaint metrics
-- Action completion monitoring
-- Effectiveness measurement with appropriate disclaimers
+- Before-and-after complaint analysis.
+- Preventive action monitoring.
+- Complaint reduction trends.
+- Intervention effectiveness metrics.
 
 ---
 
-## 🛠 Technology Stack
+## Technology Stack
 
-| Layer | Technology |
-|-------|-----------|
-| **Frontend** | React 18, Vite, Tailwind CSS, Recharts, React Leaflet, Lucide Icons |
-| **Backend** | Python FastAPI, Pydantic, SQLAlchemy |
-| **Database** | SQLite (PostgreSQL-ready) |
-| **AI/ML** | Scikit-learn (TF-IDF, K-Means, Cosine Similarity), NLP |
-| **Map** | Leaflet.js with OpenStreetMap |
+| Layer | Technologies |
+|---|---|
+| Frontend | React 18, Vite, Tailwind CSS |
+| Backend | Python, FastAPI |
+| Database | SQLite, SQLAlchemy |
+| AI/ML | Scikit-learn, TF-IDF, K-Means |
+| NLP | Text Processing, Cosine Similarity |
+| Visualization | Recharts |
+| Maps | React Leaflet, OpenStreetMap |
+| API | REST API, Pydantic |
+| Icons | Lucide React |
 
----
+## System Architecture
 
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.10+
-- Node.js 18+
-- npm or yarn
-
-### Backend Setup
-
-```bash
-cd backend
-
-# Create virtual environment
-python -m venv venv
-
-# Activate virtual environment
-# Windows:
-venv\Scripts\activate
-# macOS/Linux:
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Start the server (auto-seeds demo data on first run)
-uvicorn main:app --reload --port 8000
+```text
+             CITIZEN / GOVERNMENT OFFICER
+                         |
+                         v
+                 REACT FRONTEND
+                         |
+                         v
+                  FASTAPI BACKEND
+                         |
+          +--------------+--------------+
+          |              |              |
+          v              v              v
+     Complaint       Analytics       Authentication
+     Management      Engine           Module
+          |
+          v
+                AI / ML ENGINE
+          |
+     +----+----------+-----------+
+     |               |           |
+     v               v           v
+  Duplicate       Complaint    Root Cause
+  Detection       Analysis     Clustering
+     |               |           |
+     +---------------+-----------+
+                     |
+                     v
+             AI RECOMMENDATIONS
+                     |
+                     v
+              OFFICER REVIEW
+                     |
+                     v
+             PREVENTIVE ACTIONS
+                     |
+                     v
+              IMPACT TRACKING
 ```
 
-The API will be available at `http://localhost:8000`
-API docs at `http://localhost:8000/docs`
-
-### Frontend Setup
-
-```bash
-cd frontend
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-The app will be available at `http://localhost:5173`
-
----
-
-## 🔐 Demo Credentials
-
-| Username | Password | Role |
-|----------|----------|------|
-| `admin` | `admin123` | Administrator |
-| `officer` | `officer123` | Department Officer |
-| `analyst` | `analyst123` | Data Analyst |
-
----
-
-## 📁 Project Structure
-
-```
-PROMPTWARS/
-├── backend/
-│   ├── main.py                 # FastAPI application entry point
-│   ├── database.py             # Database configuration
-│   ├── models.py               # SQLAlchemy models
-│   ├── schemas.py              # Pydantic schemas
-│   ├── seed_data.py            # Demo data generator
-│   ├── requirements.txt        # Python dependencies
-│   ├── routers/
-│   │   ├── auth.py             # Authentication endpoints
-│   │   ├── complaints.py       # Complaint CRUD endpoints
-│   │   ├── ai_analysis.py      # AI analysis endpoints
-│   │   ├── analytics.py        # Dashboard analytics
-│   │   ├── recommendations.py  # AI recommendations
-│   │   └── interventions.py    # Intervention tracking
-│   └── services/
-│       └── ai_engine.py        # Core AI/ML engine
-├── frontend/
-│   ├── package.json
-│   ├── vite.config.js
-│   ├── tailwind.config.js
-│   ├── index.html
-│   └── src/
-│       ├── main.jsx
-│       ├── App.jsx
-│       ├── index.css
-│       ├── api/
-│       │   └── index.js        # API client with fallbacks
-│       ├── components/
-│       │   ├── Layout.jsx      # Sidebar + main layout
-│       │   ├── KPICard.jsx     # Reusable KPI card
-│       │   ├── ComplaintCard.jsx
-│       │   └── SimilarityBadge.jsx
-│       └── pages/
-│           ├── Login.jsx
-│           ├── Dashboard.jsx
-│           ├── ComplaintAnalysis.jsx
-│           ├── ComplaintExplorer.jsx
-│           ├── RootCauseIntelligence.jsx
-│           ├── GeographicalAnalytics.jsx
-│           ├── AIRecommendations.jsx
-│           ├── DepartmentManagement.jsx
-│           └── InterventionTracking.jsx
-└── README.md
-```
-
----
-
-## 📡 API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/api/auth/login` | User login |
-| GET | `/api/auth/me` | Get current user |
-| POST | `/api/complaints` | Submit complaint |
-| GET | `/api/complaints` | List complaints |
-| GET | `/api/complaints/{id}` | Get complaint details |
-| POST | `/api/ai/analyze` | AI complaint analysis |
-| POST | `/api/ai/detect-duplicates` | Detect duplicate complaints |
-| GET | `/api/ai/root-causes` | List root cause clusters |
-| POST | `/api/ai/discover-root-causes` | Trigger root cause discovery |
-| GET | `/api/analytics/dashboard` | Dashboard KPIs |
-| GET | `/api/analytics/trends` | Complaint trends |
-| GET | `/api/analytics/hotspots` | Geographic hotspots |
-| GET | `/api/analytics/departments` | Department statistics |
-| GET | `/api/recommendations` | List recommendations |
-| POST | `/api/recommendations/{id}/feedback` | Submit feedback |
-| POST | `/api/actions` | Create preventive action |
-| GET | `/api/actions` | List actions |
-| PUT | `/api/actions/{id}` | Update action status |
-| GET | `/api/interventions` | Intervention tracking |
-| GET | `/api/interventions/metrics` | Intervention metrics |
-
-Full API documentation available at `http://localhost:8000/docs` (Swagger UI)
-
----
-
-## 🤖 AI/ML Pipeline
+## AI/ML Workflow
 
 ### Complaint Analysis
-1. **Text Preprocessing**: Clean and normalize complaint text
-2. **TF-IDF Vectorization**: Convert text to numerical features
-3. **Category Classification**: Classify into predefined categories using keyword matching and similarity
-4. **Priority Assignment**: Rule-based priority scoring from content analysis
-5. **Summary Generation**: Extract key information for quick review
+1. Receive complaint text.
+2. Clean and normalize the text.
+3. Convert text into TF-IDF vectors.
+4. Identify complaint categories.
+5. Suggest the responsible department.
+6. Calculate priority.
+7. Generate a short summary.
 
 ### Duplicate Detection
-1. **TF-IDF Vectorization**: Vectorize all complaint texts
-2. **Cosine Similarity**: Compute pairwise similarity scores
-3. **Threshold Classification**: Exact (>85%), Near (60-85%), Recurring (40-60% + same location)
-4. **Explanation Generation**: Explain why complaints are considered similar
-
-### Root Cause Discovery
-1. **Corpus Construction**: Aggregate all complaints per category
-2. **TF-IDF Feature Extraction**: Extract important terms
-3. **K-Means Clustering**: Group similar complaints
-4. **Cluster Analysis**: Identify common themes per cluster
-5. **Hypothesis Generation**: Generate root cause hypotheses with confidence scores
-6. **Evidence Linking**: Link supporting complaints to each hypothesis
-
----
-
-## ⚠️ Important Disclaimers
-
-- **Demo Data**: All complaint data in this application is **synthetic** and generated for demonstration purposes only. It does not represent real government data or actual citizen complaints.
-- **AI Suggestions**: All AI-generated analyses, root causes, and recommendations are **suggestions requiring human review**. They should not be automatically acted upon without officer verification.
-- **Privacy**: The system is designed to protect complainant identities. All personal identifiers are hashed.
-- **Causation**: Intervention effectiveness metrics show correlation, not necessarily causation. Multiple factors may contribute to complaint reductions.
-
----
-
-## 🏗 Deployment
-
-### Production Build
-
-```bash
-# Frontend
-cd frontend
-npm run build
-# Output in frontend/dist/
-
-# Backend
-cd backend
-uvicorn main:app --host 0.0.0.0 --port 8000
-```
-
-### Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `DATABASE_URL` | `sqlite:///./grievance.db` | Database connection string |
-| `SECRET_KEY` | `grievance-ai-secret-key` | JWT secret key |
-| `CORS_ORIGINS` | `http://localhost:5173` | Allowed CORS origins |
-
----
-
-## 📄 License
-
-Built for the PromptWars × DevLinkHub 8-Hour AI Building Challenge.
-
----
-
-## 👥 Team
-
-Built with ❤️ using AI-assisted development.
-#   G r i e v a n c e A I - - - A I - P o w e r e d - R o o t - C a u s e - I n t e l l i g e n c e  
- #   G r i e v a n c e A I - - - A I - P o w e r e d - R o o t - C a u s e - I n t e l l i g e n c e  
- 
+1. Collect existing complaints.
+2. Generate TF-IDF representations.
+3. Calculate cosine similarity.
+4. Compare similarity scores against thresholds.
+5. Identify exact, near-duplicate, and recurring complaints.
+6. Display matching
