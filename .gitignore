@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+backend/.env.local
+
+# Local SQLite/runtime data
+backend/grievance.db
+backend/grievance.db-shm
+backend/grievance.db-wal
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Vercel
+.vercel/
+**/.vercel/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
